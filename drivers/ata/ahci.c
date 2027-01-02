@@ -446,6 +446,7 @@ static const struct pci_device_id ahci_pci_tbl[] = {
 	/* JMicron JMB582/585: force 32-bit DMA (broken 64-bit implementation) */
 	{ PCI_VDEVICE(JMICRON, 0x0582), board_ahci_jmb585 },
 	{ PCI_VDEVICE(JMICRON, 0x0585), board_ahci_jmb585 },
+
 	/* JMicron 360/1/3/5/6, match class to avoid IDE function */
 	{ PCI_VENDOR_ID_JMICRON, PCI_ANY_ID, PCI_ANY_ID, PCI_ANY_ID,
 	  PCI_CLASS_STORAGE_SATA_AHCI, 0xffffff, board_ahci_ign_iferr },
